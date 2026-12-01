@@ -8,7 +8,7 @@ user_action = input("Enter throw (rock, paper, scissors): ")
 ai_action = random.choice(["rock", "paper", "scissors"])
 
 print(f"\nYou chose {user_action}, AI chose {ai_action}.\n")
-
+while(!quit)
 if user_action == ai_action:
     print(f"Both players selected {user_action}. It's a tie!")
 elif user_action == "rock":
@@ -26,3 +26,7 @@ elif user_action == "scissors":
         print("Scissors cuts paper! You win!")
     else:
         print("Rock smashes scissors! You lose.")
+elif user_action == "quit":
+	quit == true
+	break;
+
